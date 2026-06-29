@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Task Manager</h1>
+        <form id="taskForm">
+            <input id="title" placeholder="Task title" required>
+            <input id="priority">
+            <select id="priority">
+                <option value="LOW">Low</option>
+                <option value="MEDIUM">Medium</option>
+                <option value="HIGH">HIGH</option>
+            </select>
+            <button type="submit">Add Task</button>
+        </form>
+        <div id="tasks"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
